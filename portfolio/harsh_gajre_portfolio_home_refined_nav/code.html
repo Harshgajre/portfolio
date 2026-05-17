@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HARSH GAJRE | Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#e5e2e1",
+                      "surface-variant": "#353534",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-surface-variant": "#b9cacb",
+                      "on-secondary-fixed": "#320047",
+                      "secondary-fixed-dim": "#ebb2ff",
+                      "error-container": "#93000a",
+                      "primary-fixed": "#74f5ff",
+                      "primary-container": "#00f2ff",
+                      "surface-dim": "#131313",
+                      "surface": "#131313",
+                      "on-tertiary": "#313030",
+                      "on-secondary": "#520072",
+                      "on-secondary-fixed-variant": "#74009f",
+                      "outline-variant": "#3a494b",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "outline": "#849495",
+                      "surface-tint": "#00dbe7",
+                      "on-primary-fixed-variant": "#004f54",
+                      "error": "#ffb4ab",
+                      "surface-bright": "#3a3939",
+                      "tertiary-container": "#dddad9",
+                      "inverse-on-surface": "#313030",
+                      "background": "#131313",
+                      "tertiary-fixed-dim": "#c9c6c5",
+                      "secondary-fixed": "#f8d8ff",
+                      "surface-container": "#201f1f",
+                      "secondary": "#ebb2ff",
+                      "on-primary-container": "#006a71",
+                      "on-primary-fixed": "#002022",
+                      "on-tertiary-fixed-variant": "#474646",
+                      "on-error": "#690005",
+                      "on-primary": "#00363a",
+                      "surface-container-highest": "#353534",
+                      "tertiary-fixed": "#e5e2e1",
+                      "on-secondary-container": "#fff6fc",
+                      "on-tertiary-container": "#615f5f",
+                      "surface-container-high": "#2a2a2a",
+                      "primary-fixed-dim": "#00dbe7",
+                      "tertiary": "#faf6f6",
+                      "surface-container-low": "#1c1b1b",
+                      "on-error-container": "#ffdad6",
+                      "primary": "#e1fdff",
+                      "inverse-primary": "#00696f",
+                      "inverse-surface": "#e5e2e1",
+                      "on-background": "#e5e2e1",
+                      "secondary-container": "#b600f8"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "1.25rem",
+                      "section-gap": "10rem",
+                      "margin-desktop": "5rem",
+                      "gutter": "2rem",
+                      "container-max": "1440px"
+              },
+              "fontFamily": {
+                      "display-xl": ["Syne"],
+                      "label-caps": ["JetBrains Mono"],
+                      "body-md": ["JetBrains Mono"],
+                      "headline-lg": ["Syne"],
+                      "headline-lg-mobile": ["Syne"],
+                      "body-lg": ["JetBrains Mono"],
+                      "headline-md": ["Syne"]
+              },
+              "fontSize": {
+                      "display-xl": ["96px", {"lineHeight": "100px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #050505;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 9999;
+        }
+        .neon-border-rotate {
+            border: 2px solid transparent;
+            background: linear-gradient(#131313, #131313) padding-box,
+                        linear-gradient(45deg, #00f2ff, #b600f8) border-box;
+            animation: rotate-border 4s linear infinite;
+        }
+        @keyframes rotate-border {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        .mesh-gradient {
+            background: radial-gradient(at 0% 0%, rgba(0, 219, 231, 0.15) 0px, transparent 50%),
+                        radial-gradient(at 100% 100%, rgba(182, 0, 248, 0.15) 0px, transparent 50%);
+        }
+        
+        /* Navigation Styles */
+        .nav-link {
+            position: relative;
+            padding: 0.5rem 0.25rem;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #00dbe7;
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 0 10px rgba(0, 219, 231, 0.5);
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        .nav-glow {
+            position: absolute;
+            inset: -10px -20px;
+            background: radial-gradient(circle at center, rgba(0, 219, 231, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .nav-link:hover .nav-glow {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<div class="grain-overlay"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 px-margin-mobile md:px-margin-desktop h-20 flex items-center bg-surface/30 backdrop-blur-xl border-b border-white/5">
+<div class="max-w-container-max w-full mx-auto flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">terminal</span>
+<h1 class="font-display-xl text-headline-md tracking-tighter text-on-surface">HARSH GAJRE</h1>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden lg:flex items-center gap-8">
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps active" href="#home">
+            HOME <div class="nav-glow"></div>
+</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps" href="#about">
+            ABOUT <div class="nav-glow"></div>
+</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps" href="#skills">
+            SKILLS <div class="nav-glow"></div>
+</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps" href="#projects">
+            PROJECTS <div class="nav-glow"></div>
+</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps" href="#certificates">
+            CERTIFICATES <div class="nav-glow"></div>
+</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps" href="#contact">
+            CONTACT <div class="nav-glow"></div>
+</a>
+</nav>
+<!-- Mobile Menu Button -->
+<button aria-label="Open Menu" class="lg:hidden text-on-surface p-2 focus:outline-none" id="menu-btn">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile Focus) -->
+<div class="fixed right-0 top-0 h-screen w-full sm:w-80 z-[60] flex flex-col p-8 gap-6 bg-surface-dim/95 backdrop-blur-2xl border-l border-white/10 shadow-[-20px_0_40px_rgba(0,0,0,0.5)] transition-transform duration-500 translate-x-full" id="drawer">
+<div class="flex justify-between items-center mb-8">
+<span class="font-label-caps text-label-caps text-primary tracking-widest">NAVIGATION</span>
+<button class="text-on-surface" id="close-drawer">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-4 text-primary bg-primary-container/10 border-r-2 border-primary p-4 font-label-caps text-label-caps" href="#home">
+<span class="material-symbols-outlined">home</span> HOME
+        </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-white/5 hover:text-primary transition-all p-4 font-label-caps text-label-caps" href="#about">
+<span class="material-symbols-outlined">person</span> ABOUT
+        </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-white/5 hover:text-primary transition-all p-4 font-label-caps text-label-caps" href="#skills">
+<span class="material-symbols-outlined">bolt</span> SKILLS
+        </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-white/5 hover:text-primary transition-all p-4 font-label-caps text-label-caps" href="#projects">
+<span class="material-symbols-outlined">rocket_launch</span> PROJECTS
+        </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-white/5 hover:text-primary transition-all p-4 font-label-caps text-label-caps" href="#certificates">
+<span class="material-symbols-outlined">card_membership</span> CERTIFICATES
+        </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-white/5 hover:text-primary transition-all p-4 font-label-caps text-label-caps" href="#contact">
+<span class="material-symbols-outlined">mail</span> CONTACT
+        </a>
+</nav>
+</div>
+<!-- Hero Section -->
+<main class="relative min-h-screen flex flex-col items-center justify-center pt-20 px-margin-mobile mesh-gradient overflow-hidden" id="home">
+<!-- Animated Particles Background -->
+<div class="absolute inset-0 opacity-20 pointer-events-none transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute top-1/4 left-1/4 w-2 h-2 bg-primary rounded-full blur-sm animate-pulse"></div>
+<div class="absolute top-1/2 right-1/3 w-3 h-3 bg-secondary rounded-full blur-sm animate-bounce delay-700"></div>
+<div class="absolute bottom-1/4 left-1/2 w-1.5 h-1.5 bg-primary-container rounded-full blur-sm animate-pulse delay-1000"></div>
+</div>
+<!-- Profile Placeholder -->
+<div class="relative w-48 h-48 md:w-64 md:h-64 mb-10 group transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute inset-0 neon-border-rotate rounded-full shadow-[0_0_30px_rgba(0,219,231,0.3)]"></div>
+<div class="absolute inset-2 overflow-hidden rounded-full border-4 border-surface">
+<img alt="Harsh Gajre" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A cinematic, high-fashion portrait of a young male software engineer with sharp features and a focused gaze. He is positioned against a dark, tech-inspired background with subtle blue and purple atmospheric lighting. The image style is crisp, professional, and slightly futuristic, featuring shallow depth of field and premium digital aesthetics consistent with high-end tech branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrisIrc4RZidi0mll2Dwa7JXF45VBKxCes7Nl8Kg7gTk8qXZFiAduKle7pZ3i68o1joorofzokoLylgIOfIOF8Y1rdDnVMn3fi7oA4k5erR80rX0Xi1FOup9UfuSgsp2AWho5srEtQql6HbVBtIjTZ9Ki15rkg22sFF3RjEfp3JN2ZtnbaNcrvSZuXtiVZLg_mc0TSxBLa0L5pgLFw24aPD4WfFxPPnr7H7Z9mmPCo5t1M5AjZT8VAjZYSTWjNp4XCKBnbm3fe4L8"/>
+</div>
+</div>
+<!-- Content -->
+<div class="text-center z-10 max-w-2xl transition-all duration-1000 opacity-100 translate-y-0">
+<p class="font-label-caps text-label-caps text-primary mb-4 tracking-[0.3em]">ENGINEER &amp; DESIGNER</p>
+<h2 class="font-display-xl text-headline-lg-mobile md:text-headline-lg text-on-surface leading-none mb-6">
+                HI, I'M <br/> <span class="text-primary-fixed-dim">HARSH GAJRE</span>
+</h2>
+<p class="font-body-lg text-on-surface-variant max-w-lg mx-auto mb-10 h-16">
+                Frontend Developer • UI Designer • Creative Coder
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<button class="w-full sm:w-auto px-10 py-5 bg-primary-container text-on-primary-container font-label-caps text-label-caps rounded-sm shadow-[0_0_20px_rgba(0,242,255,0.4)] hover:bg-secondary transition-all duration-300 transform hover:-translate-y-1">Project </button>
+<button class="w-full sm:w-auto px-10 py-5 border border-primary text-primary font-label-caps text-label-caps rounded-sm hover:bg-primary/5 backdrop-blur-sm transition-all duration-300">
+                    CONTACT ME
+                </button>
+</div>
+</div>
+<!-- Floating Sidebar Icons -->
+<div class="hidden md:flex fixed left-10 bottom-10 flex-col gap-6 z-40 after:content-[''] after:w-[1px] after:h-20 after:bg-white/10 after:mx-auto transition-all duration-1000 opacity-100 translate-y-0">
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#"><span class="material-symbols-outlined">terminal</span></a>
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#"><span class="material-symbols-outlined">rocket</span></a>
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#"><span class="material-symbols-outlined">bolt</span></a>
+</div>
+</main>
+<!-- Experience Preview (Bento Style) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest transition-all duration-1000 opacity-100 translate-y-0" id="projects">
+<div class="mb-20">
+<h3 class="font-display-xl text-headline-md text-on-surface border-l-4 border-primary pl-6">FEATURED WORK</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Project Card 1 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl bg-surface-container p-8 border border-white/5 hover:border-primary/50 transition-all duration-500">
+<div class="flex flex-col h-full justify-between gap-12">
+<div>
+<span class="font-label-caps text-label-caps text-secondary">01. WEB APPLICATION</span>
+<h4 class="font-display-xl text-headline-md text-on-surface mt-2">CYBERPUNK NEON INTERFACE</h4>
+<p class="font-body-md text-on-surface-variant mt-4 max-w-md">A next-generation dashboard built for high-performance data visualization with real-time feedback loops.</p>
+</div>
+<div class="flex gap-4">
+<span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-label-caps">REACT</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-label-caps">GSAP</span>
+<span class="px-3 py-1 bg-white/5 rounded-full text-[10px] font-label-caps">THREE.JS</span>
+</div>
+</div>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[320px] text-primary">blur_on</span>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container p-8 border border-white/5 hover:border-secondary/50 transition-all duration-500">
+<div class="flex flex-col h-full justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary">02. BRANDING</span>
+<h4 class="font-display-xl text-headline-md text-on-surface mt-2">QUANTUM CORE</h4>
+</div>
+<p class="font-body-md text-on-surface-variant mt-4">Visual identity for a decentralised computing network based in Switzerland.</p>
+<button class="mt-8 text-primary font-label-caps text-label-caps flex items-center gap-2">
+                        EXPLORE <span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-margin-mobile md:px-margin-desktop bg-surface border-t border-white/5" id="contact">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="text-center md:text-left">
+<h2 class="font-display-xl text-headline-md text-on-surface mb-2">HARSH GAJRE</h2>
+<p class="font-body-md text-on-surface-variant opacity-60 tracking-widest uppercase text-[10px]">DESIGNING FOR THE FUTURE</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-all" href="#">GITHUB</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-all" href="#">LINKEDIN</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-all" href="#">EMAIL</a>
+</div>
+<div class="text-secondary font-body-md text-center text-[12px] opacity-80">
+                © 2024 HARSH GAJRE. ENGINEERED FOR THE FUTURE.
+            </div>
+</div>
+</footer>
+<!-- Navigation Logic -->
+<script>
+        // Hamburger Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-drawer');
+        const drawer = document.getElementById('drawer');
+        
+        menuBtn.addEventListener('click', () => {
+            drawer.classList.remove('translate-x-full');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            drawer.classList.add('translate-x-full');
+        });
+
+        // Close drawer when clicking nav items
+        document.querySelectorAll('#drawer nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                drawer.classList.add('translate-x-full');
+            });
+        });
+
+        // Active Link Highlighting on Scroll
+        const sections = document.querySelectorAll('main, section, footer');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Intersection Observer for Reveal Animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        };
+
+        const observer = new IntersectionObserver(revealCallback, observerOptions);
+        document.querySelectorAll('section, main > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
